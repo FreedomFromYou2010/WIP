@@ -74,14 +74,14 @@ do
               for _, bool in pairs(wood:GetChildren() do
                 if bool.Name  == humanoid.Parent.Name then
                   wood.Trunk1.CFrame = humseat.Parent.Weld.Bedregion
-                else return end
+                else return 
               end
             end
           end
         end
 				
 			    if not enabled then
-				    return end
+				    return 
 			    end
     	end
 	end)
